@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BuildHr — HR Consulting & Zoho Automation | India's Trusted HR Partner</title>
+<meta name="description" content="15+ years of HR consulting, leadership development, and Zoho automation for SMEs and enterprises across India. Advanced Zoho Partner."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --obs:#0B0F19;--obs2:#111827;--obs3:#1C2535;
+  --teal:#00D4E8;--teal2:rgba(0,212,232,0.12);--teal3:rgba(0,212,232,0.35);
+  --amber:#FFB800;--amber2:rgba(255,184,0,0.12);--amber3:rgba(255,184,0,0.35);
+  --white:#fff;--w70:rgba(255,255,255,0.7);--w45:rgba(255,255,255,0.45);
+  --w12:rgba(255,255,255,0.12);--w06:rgba(255,255,255,0.06);
+  --fd:'Syne',sans-serif;--fm:'DM Mono',monospace;--fb:'Outfit',sans-serif;
+  --r:8px;--rl:16px;
+}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--obs);color:var(--white);font-family:var(--fb);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-thumb{background:var(--teal)}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1rem 4rem;
+  background:rgba(11,15,25,0.85);
+  backdrop-filter:blur(24px);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  transition:padding 0.3s;
+}
+.logo{font-family:var(--fd);font-size:1.5rem;font-weight:800;letter-spacing:-0.03em}
+.logo span:first-child{color:var(--white)}
+.logo span:last-child{color:var(--amber)}
+.nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}
+.nav-links a{font-size:0.875rem;color:var(--w45);transition:color 0.2s;font-weight:400}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{
+  background:var(--teal);color:var(--obs);
+  font-family:var(--fm);font-size:0.72rem;font-weight:500;
+  letter-spacing:0.08em;text-transform:uppercase;
+  padding:0.6rem 1.4rem;border-radius:var(--r);
+  border:none;cursor:pointer;transition:background 0.2s,transform 0.15s;
+}
+.nav-cta:hover{background:var(--amber);transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:22px;height:1.5px;background:var(--w70);border-radius:2px;transition:all 0.3s}
+
+/* ── HERO ── */
+#hero{
+  min-height:100vh;display:flex;align-items:center;
+  padding:8rem 4rem 5rem;
+  position:relative;overflow:hidden;
+}
+#hero-canvas{position:absolute;inset:0;z-index:0;width:100%;height:100%}
+.hero-inner{
+  position:relative;z-index:2;max-width:1300px;margin:0 auto;width:100%;
+  display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:0.6rem;
+  background:var(--teal2);border:1px solid var(--teal3);
+  padding:0.35rem 0.9rem;border-radius:100px;margin-bottom:1.75rem;
+}
+.hero-eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--teal);animation:blink 2s infinite}
+@keyframes blink{0%,100%{box-shadow:0 0 6px var(--teal)}50%{box-shadow:0 0 18px var(--teal),0 0 6px var(--teal)}}
+.hero-eyebrow span{font-family:var(--fm);font-size:0.68rem;color:var(--teal);letter-spacing:0.1em;text-transform:uppercase}
+.hero-h1{
+  font-family:var(--fd);font-size:clamp(2.6rem,4.5vw,4rem);
+  font-weight:800;line-height:1.08;letter-spacing:-0.03em;margin-bottom:1.5rem;
+}
+.hl-teal{color:var(--teal)}
+.hl-amber{color:var(--amber)}
+.hero-p{font-size:1.05rem;color:var(--w45);line-height:1.75;font-weight:300;margin-bottom:2.5rem;max-width:500px}
+.hero-btns{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;margin-bottom:3rem}
+.btn-p{
+  background:var(--teal);color:var(--obs);
+  font-family:var(--fm);font-size:0.76rem;font-weight:500;
+  letter-spacing:0.06em;text-transform:uppercase;
+  padding:0.85rem 1.8rem;border-radius:var(--r);
+  border:none;cursor:pointer;transition:all 0.25s;
+  box-shadow:0 0 24px rgba(0,212,232,0.2);
+}
+.btn-p:hover{background:var(--amber);box-shadow:0 0 24px rgba(255,184,0,0.25);transform:translateY(-2px)}
+.btn-s{
+  background:none;border:1px solid rgba(255,255,255,0.15);
+  color:var(--w70);font-family:var(--fm);font-size:0.76rem;
+  letter-spacing:0.06em;text-transform:uppercase;
+  padding:0.85rem 1.8rem;border-radius:var(--r);
+  cursor:pointer;transition:all 0.25s;
+}
+.btn-s:hover{border-color:var(--teal);color:var(--teal)}
+.hero-trust{display:flex;align-items:center;gap:2rem}
+.trust-stat{text-align:center}
+.trust-num{font-family:var(--fd);font-size:1.6rem;font-weight:800;letter-spacing:-0.03em;line-height:1}
+.trust-num.t{color:var(--teal)}
+.trust-num.a{color:var(--amber)}
+.trust-lbl{font-family:var(--fm);font-size:0.6rem;color:var(--w45);letter-spacing:0.08em;margin-top:3px;text-transform:uppercase}
+.trust-divider{width:1px;height:32px;background:rgba(255,255,255,0.1)}
+
+/* Hero right — card stack */
+.hero-right{position:relative;height:480px}
+.hero-card{
+  position:absolute;background:var(--obs2);
+  border:1px solid rgba(255,255,255,0.08);border-radius:var(--rl);
+  padding:1.5rem;backdrop-filter:blur(12px);
+}
+.hc1{width:260px;top:0;right:0;animation:float1 6s ease-in-out infinite}
+.hc2{width:280px;top:140px;left:0;animation:float2 7s ease-in-out infinite 1s}
+.hc3{width:240px;bottom:0;right:20px;animation:float1 8s ease-in-out infinite 2s}
+@keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hc-label{font-family:var(--fm);font-size:0.62rem;color:var(--teal);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:0.6rem}
+.hc-title{font-family:var(--fd);font-size:1rem;font-weight:700;margin-bottom:0.4rem}
+.hc-sub{font-size:0.78rem;color:var(--w45);line-height:1.5}
+.hc-bar{height:3px;border-radius:2px;margin-top:0.85rem}
+.hc-bar-teal{background:linear-gradient(90deg,var(--teal),rgba(0,212,232,0.2))}
+.hc-bar-amber{background:linear-gradient(90deg,var(--amber),rgba(255,184,0,0.2))}
+.hc-num{font-family:var(--fd);font-size:2rem;font-weight:800;color:var(--amber);line-height:1}
+.hc-zoho{
+  display:flex;align-items:center;gap:0.5rem;
+  background:rgba(255,184,0,0.08);border:1px solid var(--amber3);
+  border-radius:6px;padding:0.35rem 0.7rem;margin-top:0.6rem;width:fit-content;
+}
+.hc-zoho span{font-family:var(--fm);font-size:0.62rem;color:var(--amber);letter-spacing:0.08em}
+
+/* ── SECTION COMMON ── */
+.section{padding:7rem 4rem}
+.section-inner{max-width:1300px;margin:0 auto}
+.eyebrow{
+  font-family:var(--fm);font-size:0.68rem;color:var(--teal);
+  letter-spacing:0.14em;text-transform:uppercase;
+  display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;
+}
+.eyebrow::before{content:'';width:32px;height:1px;background:var(--teal);opacity:0.5}
+.section-h2{
+  font-family:var(--fd);font-size:clamp(1.9rem,3.5vw,3rem);
+  font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1rem;
+}
+.section-sub{font-size:1rem;color:var(--w45);line-height:1.75;font-weight:300;max-width:560px}
+
+/* ── PROBLEM BANNER ── */
+#problem{
+  padding:3rem 4rem;
+  background:linear-gradient(135deg,rgba(0,212,232,0.04),rgba(255,184,0,0.04));
+  border-top:1px solid rgba(255,255,255,0.06);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+.problem-inner{
+  max-width:1300px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;align-items:center;
+}
+.prob-item{display:flex;gap:1rem;align-items:flex-start}
+.prob-icon{
+  width:40px;height:40px;flex-shrink:0;border-radius:var(--r);
+  display:flex;align-items:center;justify-content:center;
+}
+.prob-icon.t{background:var(--teal2)}
+.prob-icon.a{background:var(--amber2)}
+.prob-icon.w{background:rgba(255,255,255,0.06)}
+.prob-t{font-weight:500;font-size:0.9rem;margin-bottom:0.25rem}
+.prob-s{font-size:0.8rem;color:var(--w45);line-height:1.6}
+
+/* ── SERVICES GRID ── */
+#services{padding:7rem 4rem}
+.services-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.08);border-radius:var(--rl);
+  overflow:hidden;margin-top:4rem;
+}
+.svc-card{
+  background:var(--obs2);padding:2.5rem;
+  position:relative;overflow:hidden;
+  transition:background 0.3s;cursor:pointer;
+}
+.svc-card:hover{background:var(--obs3)}
+.svc-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;
+  height:2px;opacity:0;transition:opacity 0.3s;
+}
+.svc-card:hover::after{opacity:1}
+.sc-teal::after{background:var(--teal)}
+.sc-amber::after{background:var(--amber)}
+.svc-badge{
+  font-family:var(--fm);font-size:0.58rem;letter-spacing:0.14em;
+  text-transform:uppercase;padding:0.25rem 0.6rem;
+  border-radius:100px;width:fit-content;margin-bottom:1.25rem;
+}
+.sb-teal{background:var(--teal2);color:var(--teal);border:1px solid var(--teal3)}
+.sb-amber{background:var(--amber2);color:var(--amber);border:1px solid var(--amber3)}
+.sb-white{background:var(--w06);color:var(--w70);border:1px solid rgba(255,255,255,0.1)}
+.svc-icon{font-size:1.6rem;margin-bottom:1rem}
+.svc-title{font-family:var(--fd);font-size:1.2rem;font-weight:700;margin-bottom:0.6rem;letter-spacing:-0.02em}
+.svc-desc{font-size:0.85rem;color:var(--w45);line-height:1.7;margin-bottom:1.25rem}
+.svc-tag{font-family:var(--fm);font-size:0.62rem;color:var(--w45);letter-spacing:0.1em}
+.svc-link{
+  font-family:var(--fm);font-size:0.7rem;color:var(--teal);
+  letter-spacing:0.08em;text-transform:uppercase;
+  display:flex;align-items:center;gap:0.4rem;margin-top:1rem;
+  transition:gap 0.2s;
+}
+.svc-card:hover .svc-link{gap:0.7rem}
+
+/* ── METRICS ── */
+#metrics{padding:6rem 4rem;background:var(--obs)}
+.metrics-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:var(--rl);overflow:hidden;margin-top:4rem;
+}
+.met-cell{
+  padding:2.75rem 2.5rem;
+  border-right:1px solid rgba(255,255,255,0.06);
+  transition:background 0.3s;
+}
+.met-cell:last-child{border-right:none}
+.met-cell:hover{background:rgba(255,255,255,0.02)}
+.met-n{
+  font-family:var(--fd);font-size:3.2rem;font-weight:800;
+  letter-spacing:-0.04em;line-height:1;margin-bottom:0.6rem;
+}
+.met-n.t{color:var(--teal)}
+.met-n.a{color:var(--amber)}
+.met-n.w{color:var(--white)}
+.met-l{font-size:0.85rem;color:var(--w45);line-height:1.55;font-weight:300}
+.met-tag{font-family:var(--fm);font-size:0.58rem;color:rgba(255,255,255,0.2);margin-top:0.6rem;letter-spacing:0.1em}
+
+/* ── ZOHO SECTION ── */
+#zoho{
+  padding:7rem 4rem;
+  background:linear-gradient(180deg,var(--obs),var(--obs2));
+}
+.zoho-inner{
+  max-width:1300px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;
+}
+.zoho-visual{
+  background:var(--obs2);border:1px solid rgba(0,212,232,0.12);
+  border-radius:var(--rl);padding:2rem;position:relative;overflow:hidden;
+}
+.zv-header{
+  font-family:var(--fm);font-size:0.65rem;color:var(--teal);
+  letter-spacing:0.12em;text-transform:uppercase;
+  display:flex;align-items:center;gap:0.5rem;margin-bottom:1.5rem;
+}
+.zv-dot{width:6px;height:6px;border-radius:50%;background:var(--teal);animation:blink 1.5s infinite}
+.gate-row{
+  display:flex;align-items:center;gap:1rem;
+  background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);
+  border-radius:var(--r);padding:1rem 1.1rem;margin-bottom:0.75rem;
+  transition:border-color 0.3s;
+}
+.gate-row:hover{border-color:var(--teal3)}
+.gate-n{font-family:var(--fm);font-size:0.65rem;color:var(--teal);min-width:22px;letter-spacing:0.1em}
+.gate-info{flex:1}
+.gate-name{font-size:0.85rem;font-weight:500;margin-bottom:0.2rem}
+.gate-desc{font-size:0.72rem;color:var(--w45);font-family:var(--fm)}
+.gate-val{font-family:var(--fm);font-size:0.68rem;color:var(--teal);animation:flicker 3s infinite}
+@keyframes flicker{0%,100%{opacity:1}50%{opacity:0.6}}
+.gate-bar-wrap{height:2px;background:rgba(255,255,255,0.05);border-radius:1px;margin-top:6px}
+.gate-bar-fill{height:100%;border-radius:1px}
+.zoho-features{display:flex;flex-direction:column;gap:1.25rem}
+.zf-item{
+  display:flex;gap:1rem;align-items:flex-start;
+  background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.07);
+  border-radius:var(--r);padding:1.2rem 1.4rem;
+  transition:border-color 0.3s;
+}
+.zf-item:hover{border-color:rgba(0,212,232,0.25)}
+.zf-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.zf-title{font-weight:500;font-size:0.9rem;margin-bottom:0.25rem}
+.zf-desc{font-size:0.8rem;color:var(--w45);line-height:1.6}
+.partner-badge{
+  display:inline-flex;align-items:center;gap:0.6rem;
+  background:var(--amber2);border:1px solid var(--amber3);
+  border-radius:var(--r);padding:0.6rem 1rem;margin-bottom:1.5rem;
+}
+.partner-badge span{font-family:var(--fm);font-size:0.65rem;color:var(--amber);letter-spacing:0.1em;text-transform:uppercase}
+
+/* ── FOUNDERS ── */
+#founders{padding:7rem 4rem;background:var(--obs)}
+.founders-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:4rem;
+}
+.founder-card{
+  background:var(--obs2);border:1px solid rgba(255,255,255,0.08);
+  border-radius:var(--rl);padding:2.5rem;
+  display:flex;gap:1.75rem;align-items:flex-start;
+  transition:border-color 0.3s;
+}
+.founder-card:hover{border-color:rgba(0,212,232,0.2)}
+.founder-avatar{
+  width:64px;height:64px;border-radius:50%;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--fd);font-size:1.2rem;font-weight:800;
+}
+.fa-teal{background:var(--teal2);color:var(--teal);border:1px solid var(--teal3)}
+.fa-amber{background:var(--amber2);color:var(--amber);border:1px solid var(--amber3)}
+.founder-name{font-family:var(--fd);font-size:1.1rem;font-weight:700;margin-bottom:0.2rem}
+.founder-role{font-family:var(--fm);font-size:0.65rem;color:var(--teal);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.75rem}
+.founder-desc{font-size:0.84rem;color:var(--w45);line-height:1.7}
+.founder-link{
+  display:inline-flex;align-items:center;gap:0.35rem;
+  font-family:var(--fm);font-size:0.62rem;color:var(--teal);
+  letter-spacing:0.08em;text-transform:uppercase;margin-top:0.75rem;
+}
+
+/* ── TESTIMONIALS ── */
+#social-proof{
+  padding:7rem 4rem;
+  background:linear-gradient(135deg,rgba(0,212,232,0.03),rgba(255,184,0,0.03));
+  border-top:1px solid rgba(255,255,255,0.06);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+.testi-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;margin-top:4rem}
+.testi-card{
+  background:var(--obs2);border:1px solid rgba(255,255,255,0.08);
+  border-radius:var(--rl);padding:2rem;transition:border-color 0.3s;
+}
+.testi-card:hover{border-color:rgba(0,212,232,0.2)}
+.testi-quote{font-size:0.9rem;color:var(--w70);line-height:1.75;margin-bottom:1.5rem;font-style:italic}
+.testi-name{font-weight:600;font-size:0.875rem;margin-bottom:0.2rem}
+.testi-role{font-family:var(--fm);font-size:0.62rem;color:var(--teal);letter-spacing:0.08em}
+.testi-divider{width:32px;height:1px;background:rgba(255,255,255,0.15);margin-bottom:1rem}
+
+/* ── CTA ── */
+#cta{padding:7rem 4rem;text-align:center}
+.cta-inner{max-width:680px;margin:0 auto}
+.cta-h2{
+  font-family:var(--fd);font-size:clamp(2rem,4vw,3.2rem);
+  font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin-bottom:1.25rem;
+}
+.cta-sub{font-size:1rem;color:var(--w45);line-height:1.75;margin-bottom:2.5rem;font-weight:300}
+.cta-btns{display:flex;justify-content:center;gap:1.25rem;flex-wrap:wrap;margin-bottom:2rem}
+.cta-note{font-family:var(--fm);font-size:0.65rem;color:rgba(255,255,255,0.2);letter-spacing:0.08em}
+.cta-contact-row{
+  display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:2.5rem;
+  padding-top:2rem;border-top:1px solid rgba(255,255,255,0.06);
+}
+.cta-contact-item{display:flex;align-items:center;gap:0.5rem;font-size:0.85rem;color:var(--w45)}
+.cta-contact-item a{color:var(--teal)}
+
+/* ── FOOTER ── */
+footer{
+  padding:3rem 4rem;
+  border-top:1px solid rgba(255,255,255,0.06);
+  display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;gap:2rem;
+}
+.footer-logo{font-family:var(--fd);font-size:1.25rem;font-weight:800}
+.footer-links{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap}
+.footer-links a{font-size:0.8rem;color:var(--w45);transition:color 0.2s}
+.footer-links a:hover{color:var(--white)}
+.footer-right{text-align:right;font-family:var(--fm);font-size:0.62rem;color:rgba(255,255,255,0.2);letter-spacing:0.06em}
+.footer-social{display:flex;gap:0.75rem;margin-top:0.5rem;justify-content:flex-end}
+.footer-social a{
+  width:30px;height:30px;border-radius:6px;
+  background:var(--w06);border:1px solid rgba(255,255,255,0.08);
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.75rem;color:var(--w45);transition:all 0.2s;
+}
+.footer-social a:hover{background:var(--teal2);color:var(--teal);border-color:var(--teal3)}
+
+/* ── DIVIDER ── */
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(0,212,232,0.2),transparent)}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.65s ease,transform 0.65s ease}
+.reveal.vis{opacity:1;transform:translateY(0)}
+.reveal-d1{transition-delay:0.1s}
+.reveal-d2{transition-delay:0.2s}
+.reveal-d3{transition-delay:0.3s}
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float{
+  position:fixed;bottom:2rem;right:2rem;z-index:300;
+  width:52px;height:52px;border-radius:50%;
+  background:#25D366;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,0.4);
+  cursor:pointer;transition:transform 0.2s;
+}
+.wa-float:hover{transform:scale(1.1)}
+
+/* ── ZOHO PRODUCTS SECTION ── */
+@keyframes modalIn{from{opacity:0;transform:scale(0.94) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.zp-card{background:var(--obs2);padding:1.5rem 1rem;display:flex;flex-direction:column;align-items:center;gap:0.75rem;cursor:pointer;transition:background 0.25s;position:relative;overflow:hidden}
+.zp-card:hover{background:rgba(0,212,232,0.06)}
+.zp-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--teal);transform:scaleX(0);transition:transform 0.25s;transform-origin:left}
+.zp-card:hover::after{transform:scaleX(1)}
+.zp-icon{width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;border:1px solid rgba(255,255,255,0.08)}
+.zp-name{font-family:var(--fm);font-size:0.62rem;color:var(--w70);letter-spacing:0.04em;text-align:center;line-height:1.4}
+.zp-clients{font-family:var(--fd);font-size:0.78rem;font-weight:700}
+.zp-pill{font-family:var(--fm);font-size:0.55rem;letter-spacing:0.1em;background:var(--teal2);color:var(--teal);border:1px solid var(--teal3);border-radius:100px;padding:0.15rem 0.5rem}
+.zpm-header{display:flex;align-items:center;gap:1.25rem;margin-bottom:1.75rem;padding-right:2rem}
+.zpm-icon{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+.zpm-title{font-family:var(--fd);font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:0.25rem}
+.zpm-subtitle{font-family:var(--fm);font-size:0.65rem;color:var(--teal);letter-spacing:0.1em;text-transform:uppercase}
+.zpm-stats{display:flex;gap:1rem;margin-bottom:2rem;flex-wrap:wrap}
+.zpm-stat{flex:1;min-width:100px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:1rem;text-align:center}
+.zpm-stat-n{font-family:var(--fd);font-size:1.8rem;font-weight:800;letter-spacing:-0.03em;line-height:1}
+.zpm-stat-l{font-family:var(--fm);font-size:0.6rem;color:var(--w45);letter-spacing:0.08em;margin-top:4px;text-transform:uppercase}
+.zpm-desc{font-size:0.87rem;color:var(--w45);line-height:1.75;margin-bottom:1.5rem;font-weight:300}
+.zpm-features{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.75rem}
+.zpm-feature{font-family:var(--fm);font-size:0.62rem;letter-spacing:0.08em;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09);border-radius:6px;padding:0.3rem 0.7rem;color:var(--w70)}
+.zpm-testi-heading{font-family:var(--fm);font-size:0.65rem;color:var(--teal);letter-spacing:0.14em;text-transform:uppercase;display:flex;align-items:center;gap:0.6rem;margin-bottom:1.25rem}
+.zpm-testi-heading::before{content:'';width:20px;height:1px;background:var(--teal);opacity:0.5}
+.zpm-testi{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:1.25rem 1.4rem;margin-bottom:0.85rem;transition:border-color 0.3s}
+.zpm-testi:hover{border-color:rgba(0,212,232,0.2)}
+.zpm-testi-q{font-size:0.85rem;color:var(--w70);line-height:1.75;font-style:italic;margin-bottom:0.85rem}
+.zpm-testi-meta{display:flex;align-items:center;gap:0.75rem}
+.zpm-testi-avatar{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:0.7rem;font-weight:700;flex-shrink:0}
+.zpm-testi-name{font-weight:600;font-size:0.8rem;line-height:1.3}
+.zpm-testi-role{font-family:var(--fm);font-size:0.6rem;color:var(--w45);letter-spacing:0.06em}
+.zpm-cta{background:var(--teal);color:var(--obs);font-family:var(--fm);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.75rem 1.6rem;border-radius:8px;border:none;cursor:pointer;transition:all 0.25s;width:100%;margin-top:0.5rem;box-shadow:0 0 20px rgba(0,212,232,0.15)}
+.zpm-cta:hover{background:var(--amber)}
+#zp-close-btn{display:flex;align-items:center;justify-content:center}
+#zp-close-btn:hover{background:rgba(0,212,232,0.15) !important;color:#00D4E8 !important}
+
+/* ── MOBILE ── */
+@media(max-width:960px){
+  nav{padding:1rem 1.5rem}
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+  #hero{padding:7rem 1.5rem 4rem}
+  .hero-inner{grid-template-columns:1fr;gap:3rem}
+  .hero-right{display:none}
+  .hero-h1{font-size:2.4rem}
+  .problem-inner{grid-template-columns:1fr;gap:1.5rem}
+  #problem{padding:2.5rem 1.5rem}
+  .services-grid{grid-template-columns:1fr}
+  .metrics-grid{grid-template-columns:1fr 1fr}
+  .met-cell:nth-child(2){border-right:none}
+  .zoho-inner{grid-template-columns:1fr;gap:3rem}
+  .founders-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .section,.#metrics,#zoho,#founders,#social-proof,#cta{padding:4rem 1.5rem}
+  footer{grid-template-columns:1fr;text-align:center;padding:2rem 1.5rem;gap:1.5rem}
+  .footer-right{text-align:center}
+  .footer-social{justify-content:center}
+  .cta-inner{padding:0}
+  #zoho-products{padding:4rem 1.5rem !important}
+  #zp-grid{grid-template-columns:repeat(3,1fr) !important}
+}
+@media(max-width:540px){
+  #zp-grid{grid-template-columns:repeat(2,1fr) !important}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo"><span>Build</span><span>Hr</span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#zoho">Zoho Automation</a></li>
+    <li><a href="#metrics">About</a></li>
+    <li><a href="https://partner-demo1buildhr-hr.zohorecruit.com/jobs/Careers" target="_blank">Careers</a></li>
+  </ul>
+  <button class="nav-cta" onclick="window.location='https://buildhr.co.in/hr/ContactUs'">Talk to Us</button>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-dot"></div>
+        <span>Advanced Zoho Partner · Since 2009</span>
+      </div>
+      <h1 class="hero-h1">
+        HR Built for<br/>
+        <span class="hl-teal">People.</span><br/>
+        Automated for<br/>
+        <span class="hl-amber">Scale.</span>
+      </h1>
+      <p class="hero-p">15+ years transforming how India's SMEs, family businesses, and enterprises hire, develop, and retain great people — powered by proprietary frameworks and Zoho automation.</p>
+      <div class="hero-btns">
+        <button class="btn-p" onclick="window.location='https://buildhr.co.in/hr/ContactUs'">Book a Free Strategy Call</button>
+        <button class="btn-s" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">Explore Services</button>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-stat">
+          <div class="trust-num t" id="hn1">700+</div>
+          <div class="trust-lbl">Clients Served</div>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-stat">
+          <div class="trust-num a" id="hn2">1,000+</div>
+          <div class="trust-lbl">Managers Assessed</div>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-stat">
+          <div class="trust-num t" id="hn3">15+</div>
+          <div class="trust-lbl">Years Experience</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card hc1">
+        <div class="hc-label">Zoho Automation</div>
+        <div class="hc-title">HR-In-A-Box</div>
+        <div class="hc-sub">End-to-end HRMS deployed in 30 days for SMEs</div>
+        <div class="hc-zoho">
+          <div style="width:6px;height:6px;border-radius:50%;background:var(--amber);animation:blink 2s infinite"></div>
+          <span>Advanced Zoho Partner</span>
+        </div>
+        <div class="hc-bar hc-bar-amber"></div>
+      </div>
+      <div class="hero-card hc2">
+        <div class="hc-label">Leadership Development</div>
+        <div class="hc-num">1,000+</div>
+        <div class="hc-sub" style="margin-top:0.4rem">Corporate managers assessed via Puroga program</div>
+        <div class="hc-bar hc-bar-teal" style="margin-top:0.85rem"></div>
+      </div>
+      <div class="hero-card hc3">
+        <div class="hc-label">PPL Model · Sankalp</div>
+        <div class="hc-title">Process → People → Leadership</div>
+        <div class="hc-sub">Structured HR strategy for 100+ SMEs &amp; FMBs</div>
+        <div class="hc-bar hc-bar-amber" style="margin-top:0.85rem"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM BANNER -->
+<section id="problem">
+  <div class="problem-inner">
+    <div class="prob-item reveal">
+      <div class="prob-icon t">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#00D4E8" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+      </div>
+      <div>
+        <div class="prob-t">Struggling to find and keep the right people?</div>
+        <div class="prob-s">We build the hiring systems, job frameworks, and culture architecture that attract talent that stays.</div>
+      </div>
+    </div>
+    <div class="prob-item reveal reveal-d1">
+      <div class="prob-icon a">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#FFB800" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      </div>
+      <div>
+        <div class="prob-t">Manual HR processes slowing you down?</div>
+        <div class="prob-s">Our Zoho automation stack eliminates repetitive HR tasks — from onboarding to payroll to compliance.</div>
+      </div>
+    </div>
+    <div class="prob-item reveal reveal-d2">
+      <div class="prob-icon w">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <div>
+        <div class="prob-t">Leaders not growing with the business?</div>
+        <div class="prob-s">Puroga — our leadership development framework — has shaped 1,000+ managers across India's top enterprises.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">Our Four Pillars</div>
+      <h2 class="section-h2">Proprietary Frameworks<br/>Built Over <span class="hl-teal">15 Years</span></h2>
+      <p class="section-sub">Each program is a named, tested intellectual property — not a generic consulting package.</p>
+    </div>
+    <div class="services-grid reveal reveal-d1">
+      <div class="svc-card sc-teal" onclick="window.location='https://buildhr.co.in/hr/PPLModel'">
+        <div class="svc-badge sb-teal">Sankalp · PPL Model</div>
+        <div class="svc-icon">⬡</div>
+        <div class="svc-title">HR Strategic Consulting</div>
+        <div class="svc-desc">The People-Process-Leadership model is our flagship 18-month intervention — building HR strategy, org processes, and leadership capability simultaneously for SMEs and large enterprises.</div>
+        <div class="svc-tag">Strategy · OD · Compliance · Job Frameworks</div>
+        <div class="svc-link">Explore Sankalp →</div>
+      </div>
+      <div class="svc-card sc-amber" onclick="window.location='https://buildhr.co.in/hr/LeadershipDevelopment'">
+        <div class="svc-badge sb-amber">Puroga</div>
+        <div class="svc-icon">◈</div>
+        <div class="svc-title">Leadership Development</div>
+        <div class="svc-desc">Assessment centres, executive coaching, and leadership journeys that have shaped 1,000+ corporate managers. Certified Thomas Assessors, IIM-trained faculty with 29 years of experience.</div>
+        <div class="svc-tag">Assessment · Coaching · Executive Search</div>
+        <div class="svc-link">Explore Puroga →</div>
+      </div>
+      <div class="svc-card sc-teal" onclick="window.location='https://buildhr.co.in/hr/HRTechSolutions'">
+        <div class="svc-badge sb-teal">KRIYA · Zoho Partner</div>
+        <div class="svc-icon">◎</div>
+        <div class="svc-title">HR Technology (Zoho)</div>
+        <div class="svc-desc">As an Advanced Zoho Partner for 8+ years, we implement and customise Zoho Recruit, People, and Payroll — turning your entire HR operation into an automated, data-driven system.</div>
+        <div class="svc-tag">Zoho Recruit · Zoho People · Zoho Payroll</div>
+        <div class="svc-link">Explore KRIYA →</div>
+      </div>
+      <div class="svc-card sc-amber" onclick="window.location='https://hrinabox.in'">
+        <div class="svc-badge sb-amber">HR-IN-A-BOX</div>
+        <div class="svc-icon">⊞</div>
+        <div class="svc-title">HR-In-A-Box for SMEs</div>
+        <div class="svc-desc">A plug-and-play HR system designed specifically for growing SMEs and family businesses. Get structured HR — PMS, LMS, compliance, onboarding — deployed in weeks, not quarters.</div>
+        <div class="svc-tag">SME · FMB · One-stop HR · 30-day launch</div>
+        <div class="svc-link">Visit hrinabox.in →</div>
+      </div>
+      <div class="svc-card sc-teal" onclick="window.location='https://buildhr.co.in/hr/HRServices'">
+        <div class="svc-badge sb-white">Maanush</div>
+        <div class="svc-icon">◷</div>
+        <div class="svc-title">Performance Management</div>
+        <div class="svc-desc">Modern performance frameworks that go beyond appraisals — OKRs, continuous feedback loops, 360° assessments, and competency-linked development plans.</div>
+        <div class="svc-tag">PMS · OKRs · 360° · Appraisals</div>
+        <div class="svc-link">Explore Maanush →</div>
+      </div>
+      <div class="svc-card sc-amber" onclick="window.location='https://buildhr.co.in/hr/HRServices'">
+        <div class="svc-badge sb-white">Chaitanya</div>
+        <div class="svc-icon">◉</div>
+        <div class="svc-title">Competency &amp; Recruitment</div>
+        <div class="svc-desc">7,000+ candidates placed across technical and non-technical roles. Competency frameworks, job descriptions, and targeted mass recruitment — from Base of Pyramid to CXO level.</div>
+        <div class="svc-tag">Recruitment · Competency · Executive Search</div>
+        <div class="svc-link">Explore Chaitanya →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- METRICS -->
+<section id="metrics">
+  <div class="section-inner">
+    <div class="reveal" style="text-align:center">
+      <div class="eyebrow" style="justify-content:center">Verified Track Record</div>
+      <h2 class="section-h2" style="text-align:center">15 Years of <span class="hl-amber">Measurable Impact</span></h2>
+    </div>
+    <div class="metrics-grid reveal reveal-d1">
+      <div class="met-cell">
+        <div class="met-n t"><span class="counter" data-target="700" data-suffix="+">0</span></div>
+        <div class="met-l">Clients served across diverse industries since 2009</div>
+        <div class="met-tag">CLIENTS.TOTAL</div>
+      </div>
+      <div class="met-cell">
+        <div class="met-n a"><span class="counter" data-target="1000" data-suffix="+">0</span></div>
+        <div class="met-l">Corporate managers assessed and developed via Puroga</div>
+        <div class="met-tag">MANAGERS.DEVELOPED</div>
+      </div>
+      <div class="met-cell">
+        <div class="met-n w"><span class="counter" data-target="7000" data-suffix="+">0</span></div>
+        <div class="met-l">Candidates recruited and placed across technical and non-tech roles</div>
+        <div class="met-tag">CANDIDATES.PLACED</div>
+      </div>
+      <div class="met-cell">
+        <div class="met-n a"><span class="counter" data-target="8" data-suffix="+">0</span></div>
+        <div class="met-l">Years as Advanced Zoho Certified Partner — longest in region</div>
+        <div class="met-tag">ZOHO_PARTNER.YEARS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ZOHO AUTOMATION -->
+<section id="zoho">
+  <div class="zoho-inner section-inner">
+    <div class="zoho-visual reveal">
+      <div class="zv-header">
+        <div class="zv-dot"></div>
+        Live Automation Pipeline
+      </div>
+      <div class="gate-row">
+        <span class="gate-n">G1</span>
+        <div class="gate-info">
+          <div class="gate-name">Zoho Recruit</div>
+          <div class="gate-desc">Automated candidate sourcing &amp; onboarding</div>
+          <div class="gate-bar-wrap"><div class="gate-bar-fill" style="width:85%;background:var(--teal)"></div></div>
+        </div>
+        <span class="gate-val" id="gv1">247/hr</span>
+      </div>
+      <div class="gate-row">
+        <span class="gate-n">G2</span>
+        <div class="gate-info">
+          <div class="gate-name">Zoho People</div>
+          <div class="gate-desc">Dynamic lifecycle &amp; HRMS tracking</div>
+          <div class="gate-bar-wrap"><div class="gate-bar-fill" style="width:62%;background:var(--amber)"></div></div>
+        </div>
+        <span class="gate-val" id="gv2" style="color:var(--amber)">183/hr</span>
+      </div>
+      <div class="gate-row">
+        <span class="gate-n">G3</span>
+        <div class="gate-info">
+          <div class="gate-name">Zoho Payroll</div>
+          <div class="gate-desc">Real-time compensation &amp; compliance</div>
+          <div class="gate-bar-wrap"><div class="gate-bar-fill" style="width:44%;background:var(--w45)"></div></div>
+        </div>
+        <span class="gate-val" id="gv3" style="color:var(--w45)">112/hr</span>
+      </div>
+      <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.06)">
+        <div class="partner-badge" style="margin-bottom:0">
+          <div style="width:6px;height:6px;border-radius:50%;background:var(--amber);animation:blink 1.5s infinite"></div>
+          <span>Advanced &amp; Premium Zoho Partner · 8+ Years</span>
+        </div>
+      </div>
+    </div>
+    <div class="reveal reveal-d1">
+      <div class="eyebrow">Zoho Automation</div>
+      <h2 class="section-h2">From First Click<br/>to <span class="hl-teal">First Payslip</span></h2>
+      <p class="section-sub" style="margin-bottom:2rem">As South India's most experienced Zoho HR partner, we don't just install software — we redesign your entire people operation around it.</p>
+      <div class="zoho-features">
+        <div class="zf-item">
+          <div class="zf-dot" style="background:var(--teal);box-shadow:0 0 8px var(--teal)"></div>
+          <div>
+            <div class="zf-title">Zero-touch onboarding</div>
+            <div class="zf-desc">Offer letters, NDAs, and onboarding tasks auto-generated the moment a candidate is selected in Zoho Recruit.</div>
+          </div>
+        </div>
+        <div class="zf-item">
+          <div class="zf-dot" style="background:var(--amber);box-shadow:0 0 8px var(--amber)"></div>
+          <div>
+            <div class="zf-title">Real-time compliance ledger</div>
+            <div class="zf-desc">Statutory deductions auto-calculated, audit trails maintained, 100% PF/ESI/TDS compliance documented in Zoho Payroll.</div>
+          </div>
+        </div>
+        <div class="zf-item">
+          <div class="zf-dot" style="background:var(--w45)"></div>
+          <div>
+            <div class="zf-title">People analytics dashboard</div>
+            <div class="zf-desc">Live attrition prediction, performance tracking, and headcount velocity — all in one Zoho People command center.</div>
+          </div>
+        </div>
+      </div>
+      <button class="btn-p" style="margin-top:2rem" onclick="window.location='https://buildhr.co.in/hr/HRTechSolutions'">See Zoho Solutions →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     ZOHO PRODUCTS EXPERTISE — NEW INTERACTIVE SECTION
+     ═══════════════════════════════════════════════════════ -->
+<div class="divider"></div>
+
+<section id="zoho-products" style="padding:7rem 4rem;background:var(--obs2)">
+  <div class="section-inner" style="max-width:1300px;margin:0 auto">
+    <div class="reveal" style="text-align:center;margin-bottom:4rem">
+      <div class="eyebrow" style="justify-content:center">Advanced Zoho Partner</div>
+      <h2 class="section-h2" style="text-align:center">Our Expertise Across <span class="hl-teal">18 Zoho Products</span></h2>
+      <p class="section-sub" style="margin:0 auto;text-align:center">Click any product below to see how many clients we've implemented and what they say.</p>
+    </div>
+    <div id="zp-grid" class="reveal reveal-d1" style="display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.08);border-radius:16px;overflow:hidden">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ZOHO PRODUCT MODAL -->
+<div id="zp-modal" style="display:none;position:fixed;inset:0;z-index:500;align-items:center;justify-content:center;padding:1.5rem">
+  <div id="zp-backdrop" style="position:absolute;inset:0;background:rgba(0,0,0,0.8);backdrop-filter:blur(16px)" onclick="closeZpModal()"></div>
+  <div id="zp-panel" style="position:relative;z-index:1;background:#111827;border:1px solid rgba(0,212,232,0.2);border-radius:20px;padding:2.5rem;max-width:680px;width:100%;max-height:88vh;overflow-y:auto;animation:modalIn 0.3s ease">
+    <button id="zp-close-btn" onclick="closeZpModal()" style="position:absolute;top:1.25rem;right:1.25rem;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.5);font-size:0.9rem;width:32px;height:32px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1;transition:all 0.2s">&#10005;</button>
+    <div id="zp-modal-content"></div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- FOUNDERS -->
+<section id="founders" class="section">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">The People Behind BuildHr</div>
+      <h2 class="section-h2">29 Years Each.<br/><span class="hl-amber">58 Years Combined.</span></h2>
+      <p class="section-sub">BuildHr is founded and led by two of India's most experienced HR practitioners — not sales managers, not software vendors.</p>
+    </div>
+    <div class="founders-grid reveal reveal-d1">
+      <div class="founder-card">
+        <div class="founder-avatar fa-teal">YD</div>
+        <div>
+          <div class="founder-name">Yogita D</div>
+          <div class="founder-role">Managing Director</div>
+          <div class="founder-desc">Post-graduate in Social Work with 29 years of consulting experience. Specialises in HR Systems, Job Descriptions, Performance Management, and Organisation Development. Certified Lead Auditor in ISO 9000, Certified Assessor.</div>
+          <a href="https://www.linkedin.com/in/yogita-lakshmi-narayan-9a2b9b13/" target="_blank" class="founder-link">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="founder-card">
+        <div class="founder-avatar fa-amber">NJ</div>
+        <div>
+          <div class="founder-name">Lakshmi Narayan NJ</div>
+          <div class="founder-role">Executive Director</div>
+          <div class="founder-desc">Post-graduate in Social Work, IIM Bangalore trained. 29 years in behavioural science, HR strategy, and employee relations. Certified Thomas Assessor and CII HR Excellence Award Assessor.</div>
+          <a href="https://www.linkedin.com/in/lakshminarayannj/" target="_blank" class="founder-link">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="social-proof">
+  <div class="section-inner">
+    <div class="reveal" style="text-align:center">
+      <div class="eyebrow" style="justify-content:center">Client Voices</div>
+      <h2 class="section-h2" style="text-align:center">What Our Clients Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-divider"></div>
+        <div class="testi-quote">"BuildHr transformed how we hire. The Zoho Recruit setup they built for us cut our time-to-hire by nearly half. Their team actually understands both HR and technology — rare combination."</div>
+        <div class="testi-name">Manufacturing Enterprise, Coimbatore</div>
+        <div class="testi-role">100+ employees · Zoho Recruit + People</div>
+      </div>
+      <div class="testi-card reveal reveal-d1">
+        <div class="testi-divider"></div>
+        <div class="testi-quote">"The PPL Model gave us our first real org structure. For a family business that had grown to 300 people on gut feel, it was the reset we desperately needed. Highly recommend the Sankalp program."</div>
+        <div class="testi-name">Family Managed Business, Tamil Nadu</div>
+        <div class="testi-role">300+ employees · PPL Model · Sankalp</div>
+      </div>
+      <div class="testi-card reveal reveal-d2">
+        <div class="testi-divider"></div>
+        <div class="testi-quote">"We sent 12 of our senior managers through Puroga. The assessment reports were exceptionally detailed. Three of them have since been promoted. The ROI was very clear."</div>
+        <div class="testi-name">Pharma Company, South India</div>
+        <div class="testi-role">Leadership assessment · Puroga program</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-inner">
+    <div class="reveal">
+      <div class="eyebrow" style="justify-content:center">Get Started</div>
+      <h2 class="cta-h2">Your People Are<br/><span class="hl-teal">Your Competitive Edge.</span></h2>
+      <p class="cta-sub">Join 700+ companies that have already transformed their HR with BuildHr. One free strategy call is all it takes to start.</p>
+      <div class="cta-btns">
+        <button class="btn-p" onclick="window.location='https://buildhr.co.in/hr/ContactUs'">Book Free Strategy Call</button>
+        <button class="btn-s" onclick="window.location='https://hrinabox.in'">Explore HR-In-A-Box</button>
+      </div>
+      <div class="cta-note">No commitment. We'll listen first, then recommend only what fits.</div>
+      <div class="cta-contact-row">
+        <div class="cta-contact-item">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.37 10.5 19.79 19.79 0 011.3 1.84 2 2 0 013.28 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          <a href="tel:+918939757575">+91 89397 57575</a>
+        </div>
+        <div class="cta-contact-item">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          <a href="mailto:info@buildhr.co.in">info@buildhr.co.in</a>
+        </div>
+        <div class="cta-contact-item">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Tiruppur &amp; Coimbatore, India
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-logo"><span style="color:var(--white)">Build</span><span style="color:var(--amber)">Hr</span></div>
+    <div style="font-family:var(--fm);font-size:0.6rem;color:rgba(255,255,255,0.2);margin-top:0.4rem;letter-spacing:0.06em">BuildHr Management Consultants Pvt. Ltd.</div>
+  </div>
+  <div class="footer-links">
+    <a href="https://buildhr.co.in/hr/AboutUs">About</a>
+    <a href="https://buildhr.co.in/hr/PPLModel">Sankalp</a>
+    <a href="https://buildhr.co.in/hr/LeadershipDevelopment">Puroga</a>
+    <a href="https://hrinabox.in" target="_blank">HR-In-A-Box</a>
+    <a href="https://buildhr.co.in/hr/HRTechSolutions">Zoho Solutions</a>
+    <a href="https://buildhr.co.in/hr/ContactUs">Contact</a>
+    <a href="https://partner-demo1buildhr-hr.zohorecruit.com/jobs/Careers" target="_blank">Careers</a>
+  </div>
+  <div class="footer-right">
+    <div>© 2024 BuildHr · buildhr.co.in</div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/buildhr/" target="_blank" aria-label="Facebook">f</a>
+      <a href="https://in.linkedin.com/company/buildhr-management-consultants" target="_blank" aria-label="LinkedIn">in</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa-float" href="https://wa.me/918939757575" target="_blank" aria-label="WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// ── HERO CANVAS ─────────────────────────────────────────
+(function(){
+  const c=document.getElementById('hero-canvas');
+  const ctx=c.getContext('2d');
+  let W,H,mx=0,my=0,pts=[];
+  function resize(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;init()}
+  function init(){
+    pts=[];
+    const N=Math.floor(W*H/8000);
+    for(let i=0;i<N;i++){
+      pts.push({
+        x:Math.random()*W,y:Math.random()*H,
+        vx:(Math.random()-0.5)*0.4,vy:(Math.random()-0.5)*0.4,
+        r:Math.random()*1.5+0.5,
+        color:Math.random()>0.5?'rgba(0,212,232,':'rgba(255,184,0,'
+      });
+    }
+  }
+  resize();
+  window.addEventListener('resize',resize);
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(let i=0;i<pts.length;i++){
+      const p=pts[i];
+      const dx=mx-p.x,dy=my-p.y,d=Math.sqrt(dx*dx+dy*dy);
+      if(d<200){p.vx+=dx/d*0.015;p.vy+=dy/d*0.015}
+      p.vx*=0.98;p.vy*=0.98;
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;
+      if(p.y<0||p.y>H)p.vy*=-1;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=p.color+'0.7)';
+      ctx.fill();
+      for(let j=i+1;j<pts.length;j++){
+        const q=pts[j];
+        const dx2=p.x-q.x,dy2=p.y-q.y,d2=Math.sqrt(dx2*dx2+dy2*dy2);
+        if(d2<100){
+          ctx.beginPath();
+          ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);
+          ctx.strokeStyle=p.color+(0.08*(1-d2/100))+')';
+          ctx.lineWidth=0.5;ctx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// ── SCROLL REVEAL ─────────────────────────────────────────
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')});
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// ── COUNTERS ──────────────────────────────────────────────
+const cio=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting&&!e.target.dataset.done){
+      e.target.dataset.done=1;
+      const target=+e.target.dataset.target;
+      const suffix=e.target.dataset.suffix||'';
+      let cur=0;const step=target/70;
+      const tm=setInterval(()=>{
+        cur=Math.min(cur+step,target);
+        e.target.textContent=Math.floor(cur).toLocaleString()+suffix;
+        if(cur>=target)clearInterval(tm);
+      },18);
+    }
+  });
+},{threshold:0.4});
+document.querySelectorAll('.counter').forEach(c=>cio.observe(c));
+
+// ── GATE RATE FLICKER ────────────────────────────────────
+setInterval(()=>{
+  const g1=document.getElementById('gv1');
+  const g2=document.getElementById('gv2');
+  const g3=document.getElementById('gv3');
+  if(g1)g1.textContent=Math.floor(230+Math.random()*40)+'/hr';
+  if(g2)g2.textContent=Math.floor(160+Math.random()*40)+'/hr';
+  if(g3)g3.textContent=Math.floor(95+Math.random()*35)+'/hr';
+},2500);
+
+// ── MOBILE MENU ──────────────────────────────────────────
+function toggleMenu(){
+  document.querySelector('.nav-links').style.display='flex';
+}
+
+// ════════════════════════════════════════════════════════
+// ZOHO PRODUCTS INTERACTIVE SECTION
+// ════════════════════════════════════════════════════════
+const ZOHO_PRODUCTS = [
+  {id:"people-plus",name:"Zoho People Plus",emoji:"👥",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:42,employees:"15,000+",industries:8,
+   desc:"Zoho People Plus is our most comprehensive HRMS implementation — covering the full employee lifecycle from onboarding to exit, with advanced analytics, LMS, and performance modules all integrated into one platform.",
+   features:["Onboarding Automation","Leave & Attendance","LMS Integration","Performance Mgmt","Employee Self-Service","HR Analytics"],
+   testimonials:[
+     {q:"BuildHr configured Zoho People Plus for our 600-person plant. What impressed us most was how they mapped our shift schedules and union-compliance requirements directly into the system. Go-live was smooth and our HR team was fully trained within 3 weeks.",name:"Ramesh Krishnamurthy",role:"VP-HR, Automotive Manufacturer, Pune",init:"RK"},
+     {q:"We tried implementing Zoho People Plus on our own and struggled for months. BuildHr came in, cleaned up our data structure, automated our appraisal workflows, and got us live in 6 weeks. The ongoing support has been excellent.",name:"Divya Subramaniam",role:"HR Manager, IT Services Company, Chennai",init:"DS"}
+   ]},
+  {id:"recruit",name:"Zoho Recruit",emoji:"🎯",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:68,employees:"25,000+",industries:12,
+   desc:"Our most-deployed Zoho product. We build end-to-end recruitment pipelines — from job posting to offer letter — with custom evaluation scorecards, automated interview scheduling, and hiring manager portals.",
+   features:["Custom Career Portal","Candidate Scorecards","Interview Automation","Offer Letter Gen","Job Board Integrations","Hiring Analytics"],
+   testimonials:[
+     {q:"BuildHr set up Zoho Recruit for our mass-hiring campaigns. We were hiring 200+ blue-collar workers a quarter and the old spreadsheet process was chaos. Now the entire funnel runs in Zoho. Our time-to-hire dropped by 40%.",name:"Suresh Babu",role:"Talent Acquisition Head, FMCG Company, Tamil Nadu",init:"SB"},
+     {q:"The career portal they built on Zoho Recruit matches our brand perfectly. The reports I pull every Monday take 5 minutes instead of 2 hours.",name:"Meena Rajagopalan",role:"HR Business Partner, IT Firm, Bangalore",init:"MR"}
+   ]},
+  {id:"people",name:"Zoho People",emoji:"🏢",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:55,employees:"20,000+",industries:10,
+   desc:"Core HRMS for SMEs and mid-market companies. We implement Zoho People with full leave management, attendance integration (biometric/face recognition), document vault, and compliance reporting.",
+   features:["Leave Management","Attendance Integration","Document Vault","Org Chart","Exit Management","Compliance Reports"],
+   testimonials:[
+     {q:"Our biometric system was completely disconnected from our HR records. BuildHr integrated Zoho People with our attendance device and now our payroll inputs are auto-generated. We save 3 days every month on payroll processing alone.",name:"Kavitha Nair",role:"HR Head, Textile Group, Tiruppur",init:"KN"},
+     {q:"Simple, clean implementation. BuildHr configured our leave policies within two weeks. The employee self-service portal has drastically reduced HR queries.",name:"Venkat Raman",role:"Admin Manager, Engineering Co., Coimbatore",init:"VR"}
+   ]},
+  {id:"payroll",name:"Zoho Payroll",emoji:"💰",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:38,employees:"12,000+",industries:7,
+   desc:"Fully compliant Indian payroll on Zoho — PF, ESI, TDS, PT, LWF all auto-calculated. We map your CTC structures, configure salary templates, and set up statutory filing integrations.",
+   features:["PF/ESI Auto-calc","TDS Compliance","Payslip Automation","Statutory Filing","Arrears Processing","Bank File Export"],
+   testimonials:[
+     {q:"BuildHr migrated us to Zoho Payroll in 45 days. All compliance calculations are perfect and the government portal integrations work seamlessly.",name:"Prakash Sundaram",role:"CFO, Manufacturing SME, Salem",init:"PS"},
+     {q:"The payroll compliance automation alone justifies the investment. We have had zero compliance issues since go-live 18 months ago.",name:"Lakshmi Devi",role:"Accounts Head, Healthcare Chain, TN",init:"LD"}
+   ]},
+  {id:"expense",name:"Zoho Expense",emoji:"🧾",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:24,employees:"8,000+",industries:6,
+   desc:"Automated expense claims, approval workflows, and reimbursement tracking integrated with your payroll and accounting stack. We map your T&E policies into Zoho Expense with multi-level approvals.",
+   features:["OCR Receipt Scan","Policy-based Limits","Multi-level Approval","Payroll Integration","Audit Trail","Analytics Dashboard"],
+   testimonials:[
+     {q:"Our field sales team was submitting expense reports on paper. BuildHr implemented Zoho Expense with mobile OCR and a 3-level approval chain. Reimbursement time went from 3 weeks to 5 days.",name:"Arjun Menon",role:"Sales Director, Pharma Distributor, Kerala",init:"AM"}
+   ]},
+  {id:"creator",name:"Zoho Creator",emoji:"⚙️",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:19,employees:"6,500+",industries:9,
+   desc:"Custom HR applications built on Zoho Creator — from contractor management systems to internal audit tools. We build what standard Zoho products don't cover out of the box.",
+   features:["Custom App Dev","Contractor Mgmt","Compliance Audit","Shift Scheduling","Employee Surveys","API Integrations"],
+   testimonials:[
+     {q:"BuildHr built our entire contractor onboarding and compliance tracking system on Zoho Creator. It replaced a manual process involving 7 different Excel files. The app is clean, fast, and our team adopted it immediately.",name:"Senthil Kumar",role:"Head of Operations, Infrastructure Co., TN",init:"SK"}
+   ]},
+  {id:"crm",name:"Zoho CRM",emoji:"🤝",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:31,employees:"10,000+",industries:11,
+   desc:"CRM implementations for HR service firms and staffing companies — candidate pipeline management, client relationship tracking, placement deal pipelines, and revenue forecasting.",
+   features:["HR Sales Pipeline","Client Management","Placement Tracking","Email Automation","Territory Mgmt","Revenue Forecasting"],
+   testimonials:[
+     {q:"BuildHr configured Zoho CRM for our recruitment consultancy. The pipeline views, activity tracking, and placement revenue reports they set up gave us complete visibility into our business for the first time.",name:"Priya Rangarajan",role:"MD, Executive Search Firm, Bangalore",init:"PR"}
+   ]},
+  {id:"projects",name:"Zoho Projects",emoji:"📋",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:15,employees:"5,000+",industries:5,
+   desc:"HR project management for large transformation programs — tracking deliverables, milestones, and team tasks across multi-site HR implementations and org development initiatives.",
+   features:["Gantt Charts","Milestone Tracking","Resource Planning","Timesheet Integration","Document Mgmt","Cross-team Collab"],
+   testimonials:[
+     {q:"BuildHr used Zoho Projects to manage our 18-month HR transformation program across 4 plants. Every task, delay, and dependency was visible to the steering committee in real time. Excellent project governance.",name:"Ravi Chandrasekaran",role:"CHRO, Conglomerate, Chennai",init:"RC"}
+   ]},
+  {id:"books",name:"Zoho Books",emoji:"📒",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:12,employees:"3,500+",industries:5,
+   desc:"Accounting integration with HR — payroll journal entries, employee reimbursements, and vendor payments for contract staff all flowing automatically from HR modules into Zoho Books.",
+   features:["Payroll Journal Entry","Reimbursement Sync","Contractor Payments","GST Compliance","Financial Reports","Bank Reconciliation"],
+   testimonials:[
+     {q:"The integration BuildHr built between Zoho Payroll and Zoho Books eliminated our month-end reconciliation headache. Salary journal entries now post automatically. Our auditors were impressed.",name:"Nagesh Iyer",role:"Finance Manager, NBFC, Coimbatore",init:"NI"}
+   ]},
+  {id:"inventory",name:"Zoho Inventory",emoji:"📦",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:8,employees:"2,800+",industries:3,
+   desc:"Asset and uniform management for large workforces — tracking laptops, safety equipment, and uniforms assigned to employees with issuance workflows linked to Zoho People.",
+   features:["Asset Issuance","Employee Asset Ledger","Return Management","Barcode Scanning","Audit Reports","HRMS Integration"],
+   testimonials:[
+     {q:"We have 800 field workers and tracking their safety equipment was a nightmare. BuildHr connected Zoho Inventory with Zoho People so every asset issuance is linked to an employee record. Recovery at exit is now 95%.",name:"Murugan S",role:"HR Manager, Construction Co., TN",init:"MS"}
+   ]},
+  {id:"analytics",name:"Zoho Analytics",emoji:"📊",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:28,employees:"18,000+",industries:9,
+   desc:"HR dashboards and people analytics built on Zoho Analytics — attrition prediction, cost-per-hire tracking, workforce productivity metrics, and executive HR scorecards that pull live data.",
+   features:["Attrition Dashboard","Workforce KPIs","Cost-per-hire","D&I Analytics","Headcount Forecast","Exec Scorecard"],
+   testimonials:[
+     {q:"BuildHr built us a real-time HR dashboard in Zoho Analytics that pulls data from Recruit, People, and Payroll. Our CHRO now has a single screen showing headcount, attrition risk, and training completion — updated live.",name:"Chandrika Mohan",role:"People Analytics Lead, Tech Co., Hyderabad",init:"CM"},
+     {q:"The attrition prediction model they configured saved us two key hires this year. The system flagged them as flight risks 6 weeks before they were likely to resign.",name:"Sridhar Venkataramaiah",role:"HR Director, BPO, Bangalore",init:"SV"}
+   ]},
+  {id:"one",name:"Zoho One",emoji:"🌐",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:22,employees:"9,000+",industries:8,
+   desc:"Full Zoho One suite implementations — integrating CRM, HR, Finance, and Operations on a single platform with unified SSO, cross-app automation via Zoho Flow, and company-wide analytics.",
+   features:["Full Suite Integration","Zoho Flow Automation","Unified SSO","Cross-app Analytics","Custom Domain Mail","40+ Apps Connected"],
+   testimonials:[
+     {q:"BuildHr implemented Zoho One for our 400-person company. CRM, HR, Payroll, and Finance are all on one platform now. The cross-app automations they built save hours daily.",name:"Aravind Krishnan",role:"CEO, Manufacturing SME, Coimbatore",init:"AK"}
+   ]},
+  {id:"crm-plus",name:"Zoho CRM Plus",emoji:"💎",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:9,employees:"4,000+",industries:4,
+   desc:"CRM Plus for HR consulting and staffing firms — combining CRM, SalesIQ, Campaigns, and Analytics into a unified client acquisition and engagement platform.",
+   features:["Unified Customer View","Live Chat SalesIQ","Email Campaigns","Social Media","Sentiment Analysis","Revenue Analytics"],
+   testimonials:[
+     {q:"BuildHr deployed Zoho CRM Plus and connected our website chat, email campaigns, and social media into one dashboard. Complete visibility for the first time.",name:"Nithya Subramanian",role:"Business Head, Staffing Agency, Chennai",init:"NS"}
+   ]},
+  {id:"survey",name:"Zoho Survey",emoji:"📝",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:35,employees:"14,000+",industries:10,
+   desc:"Employee engagement surveys, exit interviews, 360° feedback tools, and pulse checks built on Zoho Survey — fully branded, anonymised, with automatic report generation.",
+   features:["Pulse Surveys","Exit Interviews","360° Feedback","eNPS Measurement","Anonymous Responses","Auto Reports"],
+   testimonials:[
+     {q:"BuildHr designed our annual employee engagement survey on Zoho Survey with full anonymity controls. Response rate jumped from 44% to 78%.",name:"Usha Krishnaswamy",role:"L&D Manager, Pharma Co., Chennai",init:"UK"},
+     {q:"The quarterly pulse surveys give us early warning on team morale. We have caught two potential attrition clusters this year based on survey signals.",name:"Balaji Narayanan",role:"HR VP, IT Services, Pune",init:"BN"}
+   ]},
+  {id:"workplace",name:"Zoho Workplace",emoji:"💬",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:14,employees:"6,000+",industries:5,
+   desc:"Zoho Workplace as a complete digital workspace — mail, cliq, writer, and connect — fully integrated with Zoho People for HR notifications, leave approvals, and company communications.",
+   features:["Zoho Mail Setup","Team Chat (Cliq)","Intranet Connect","Video Conferencing","Document Collab","HRMS Integration"],
+   testimonials:[
+     {q:"BuildHr migrated our 350-person company from Gmail to Zoho Workplace in 3 weeks with zero data loss. Our HR notifications and leave approvals all flow through one platform now.",name:"Geetha Swaminathan",role:"IT Head, Retail Chain, Tamil Nadu",init:"GS"}
+   ]},
+  {id:"pos",name:"Zoho Pos",emoji:"🖥️",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:7,employees:"2,200+",industries:2,
+   desc:"Zoho POS for retail and F&B businesses — integrated with HR for shift management, sales-linked incentive calculation, and staff performance tracking.",
+   features:["Shift Attendance","Sales Incentive Calc","Multi-outlet HR","Staff Performance","Inventory HR Link","Payroll Integration"],
+   testimonials:[
+     {q:"BuildHr integrated Zoho POS with our HR system so shift attendance, sales targets, and incentive calculations are all automated. What used to take 2 hours daily now happens without any manual input.",name:"Deepak Chandran",role:"Operations Head, F&B Chain, Kerala",init:"DC"}
+   ]},
+  {id:"desk",name:"zoho-desk",emoji:"🎧",color:"#00D4E8",colorBg:"rgba(0,212,232,0.12)",clients:18,employees:"7,500+",industries:7,
+   desc:"Internal HR help desk on Zoho Desk — employee ticket system for HR queries, IT requests, and admin issues, with SLA tracking and escalation workflows so nothing falls through the cracks.",
+   features:["Employee Query Portal","SLA Management","Auto-assignment","Knowledge Base","Escalation Workflows","HR Ticket Analytics"],
+   testimonials:[
+     {q:"Employees now raise HR queries as tickets instead of calling or WhatsApp-ing our team. Response time is measured, SLAs are tracked, and nothing falls through the cracks.",name:"Renuka Pillai",role:"HR Operations Manager, IT Co., Trivandrum",init:"RP"}
+   ]},
+  {id:"trainercentral",name:"TrainerCentral",emoji:"🎓",color:"#FFB800",colorBg:"rgba(255,184,0,0.12)",clients:11,employees:"4,500+",industries:5,
+   desc:"Corporate LMS on TrainerCentral — onboarding courses, compliance training, product knowledge programs, and leadership learning journeys, all built and hosted by BuildHr for your organisation.",
+   features:["Custom Course Builder","Video Lessons","Assessments & Quizzes","Certificates","Progress Tracking","Completion Reporting"],
+   testimonials:[
+     {q:"BuildHr built our entire induction program on TrainerCentral — 12 modules, videos, assessments, and an auto-issued certificate. New joiners complete it before day one on the floor. Our onboarding CSAT went from 3.2 to 4.6.",name:"Vijayalakshmi R",role:"L&D Head, Manufacturing Co., Hosur",init:"VL"}
+   ]}
+];
+
+function renderZpGrid() {
+  const grid = document.getElementById('zp-grid');
+  if (!grid) return;
+  grid.innerHTML = ZOHO_PRODUCTS.map(p =>
+    `<div class="zp-card" onclick="openZpModal('${p.id}')" title="Click to explore ${p.name}">` +
+      `<div class="zp-icon" style="background:${p.colorBg};border-color:${p.color}33">${p.emoji}</div>` +
+      `<div class="zp-name">${p.name}</div>` +
+      `<div class="zp-clients" style="color:${p.color}">${p.clients}+</div>` +
+      `<div class="zp-pill">clients</div>` +
+    `</div>`
+  ).join('');
+}
+
+function openZpModal(id) {
+  const p = ZOHO_PRODUCTS.find(x => x.id === id);
+  if (!p) return;
+  const accent2 = p.color === '#00D4E8' ? '#FFB800' : '#00D4E8';
+  const statsHTML =
+    `<div class="zpm-stats">` +
+      `<div class="zpm-stat"><div class="zpm-stat-n" style="color:${p.color}">${p.clients}+</div><div class="zpm-stat-l">Clients Implemented</div></div>` +
+      `<div class="zpm-stat"><div class="zpm-stat-n" style="color:${accent2}">${p.employees}</div><div class="zpm-stat-l">Employees on Platform</div></div>` +
+      `<div class="zpm-stat"><div class="zpm-stat-n" style="color:#fff">${p.industries}</div><div class="zpm-stat-l">Industries Served</div></div>` +
+    `</div>`;
+  const featHTML = `<div class="zpm-features">${p.features.map(f => `<span class="zpm-feature">${f}</span>`).join('')}</div>`;
+  const testiHTML = p.testimonials.map(t =>
+    `<div class="zpm-testi">` +
+      `<div class="zpm-testi-q">&ldquo;${t.q}&rdquo;</div>` +
+      `<div class="zpm-testi-meta">` +
+        `<div class="zpm-testi-avatar" style="background:${p.colorBg};border:1px solid ${p.color}44;color:${p.color}">${t.init}</div>` +
+        `<div><div class="zpm-testi-name">${t.name}</div><div class="zpm-testi-role">${t.role}</div></div>` +
+      `</div>` +
+    `</div>`
+  ).join('');
+
+  document.getElementById('zp-modal-content').innerHTML =
+    `<div class="zpm-header">` +
+      `<div class="zpm-icon" style="background:${p.colorBg};border:1px solid ${p.color}33">${p.emoji}</div>` +
+      `<div>` +
+        `<div class="zpm-title">${p.name}</div>` +
+        `<div class="zpm-subtitle">BuildHr Implementation Track Record</div>` +
+      `</div>` +
+    `</div>` +
+    statsHTML +
+    `<p class="zpm-desc">${p.desc}</p>` +
+    featHTML +
+    `<div class="zpm-testi-heading">Client Voices</div>` +
+    testiHTML +
+    `<button class="zpm-cta" onclick="window.location='https://buildhr.co.in/hr/ContactUs'">Implement ${p.name} for My Company &rarr;</button>`;
+
+  const modal = document.getElementById('zp-modal');
+  modal.style.display = 'flex';
+  document.getElementById('zp-panel').scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeZpModal() {
+  document.getElementById('zp-modal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeZpModal(); });
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderZpGrid);
+} else {
+  renderZpGrid();
+}
+</script>
+</body>
+</html>
